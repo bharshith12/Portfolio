@@ -48,7 +48,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       college: "Sri Vivekananda Junior College",
-      Branch: "MPC",
+      branch: "MPC",
       academicyear: "2021-2023",
     },
     {
