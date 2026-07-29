@@ -34,9 +34,17 @@ export const PORTFOLIO_DATA = {
       title: "Mern",
       description: "Created my first website in MERN stack and learnt basics",
       tech: ["React", "html", "Tailwind CSS"],
-      link: "https://example.com",
+      link: "",
       github: "https://github.com/bharshith12/click"
     },
+    {
+      id: 3,
+      title: "Calculator",
+      description: "Created a smart calculator app using antigravity",
+      tech: ["React", "html", "Javascript"],
+      link: "https://example.com",
+      github: "https://github.com/bharshith12/smart-calculator"
+    }
     
   ],
 

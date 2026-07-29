@@ -25,7 +25,7 @@ export default function App() {
             </button>
             
             <div className="flex gap-8">
-              {['home', 'about', 'projects', 'education', 'contact'].map((item) => (
+              {['home', 'about', 'projects', 'education', 'contact','resume'].map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item)}
